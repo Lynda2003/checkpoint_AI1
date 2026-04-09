@@ -1,0 +1,340 @@
+/* RESET & BASE */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  html {
+    scroll-behavior: smooth; 
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0f0f0f;
+    color: #f0f0f0;
+    line-height: 1.7;
+  }
+  
+  /* NAVBAR */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+  
+  .logo {
+    font-size: 18px;
+    font-weight: 700;
+    color: #6ee7f7;
+    letter-spacing: 1px;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+  }
+  
+  .nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s;
+  }
+  
+  .nav-links a:hover {
+    color: #6ee7f7;
+  }
+  
+  /*  HERO SECTION */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f0f0f 0%, #1a1a2e 50%, #16213e 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 6rem 2rem 3rem;
+    position: relative;
+  }
+  
+  .hero-content {
+    max-width: 700px;
+  }
+  
+  .hero-greeting {
+    font-size: 18px;
+    color: #6ee7f7;
+    margin-bottom: 0.5rem;
+    letter-spacing: 2px;
+  }
+  
+  .hero-name {
+    font-size: 56px;        
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+    letter-spacing: -1px;
+  }
+  
+  .hero-subtitle {
+    font-size: 22px;
+    font-weight: 400;
+    color: #6ee7f7;
+    margin-bottom: 1.5rem;
+  }
+  
+  .hero-description {
+    font-size: 16px;
+    color: #aaa;
+    max-width: 580px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.8;
+  }
+  
+  /* BOUTONS */
+  .hero-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .btn {
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: opacity 0.2s, transform 0.1s;
+    cursor: pointer;
+  }
+  
+  .btn:hover {
+    opacity: 0.85;
+  }
+  
+  .btn:active {
+    transform: scale(0.97);
+  }
+  
+  .btn-primary {
+    background: #6ee7f7;
+    color: #0f0f0f;
+  }
+  
+  .btn-secondary {
+    background: transparent;
+    color: #6ee7f7;
+    border: 2px solid #6ee7f7;
+  }
+  
+  /* BADGES COMPÉTENCES */
+  .skills-bar {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 3rem;
+  }
+  
+  .skill-badge {
+    background: rgba(110, 231, 247, 0.1);
+    color: #6ee7f7;
+    border: 1px solid rgba(110, 231, 247, 0.3);
+    padding: 6px 18px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  
+  /* SECTIONS COMMUNES */
+  .section {
+    padding: 5rem 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .section-dark {
+    background: #131313;
+    max-width: 100%;
+    padding: 5rem 2rem;
+  }
+  
+  .section-dark > * {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .section-title {
+    font-size: 32px;
+    font-weight: 600;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 3rem;
+    position: relative;
+  }
+  
+  /* Ligne décorative sous le titre */
+  .section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #6ee7f7;
+    margin: 12px auto 0;
+    border-radius: 2px;
+  }
+  
+  /* CARDS À PROPOS */
+  .about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+  
+  .about-card {
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 14px;
+    padding: 2rem 1.5rem;
+    text-align: center;
+    transition: border-color 0.2s;
+  }
+  
+  .about-card:hover {
+    border-color: #6ee7f7;
+  }
+  
+  .card-icon {
+    font-size: 36px;
+    display: block;
+    margin-bottom: 1rem;
+  }
+  
+  .about-card h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 0.75rem;
+  }
+  
+  .about-card p {
+    font-size: 14px;
+    color: #999;
+    line-height: 1.7;
+  }
+  
+  /*  PASSIONS */
+  .passions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  .passion-item {
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  
+  .passion-item:hover {
+    border-color: #6ee7f7;
+    transform: translateY(-4px);
+  }
+  
+  .passion-item span {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 0.75rem;
+  }
+  
+  .passion-item p {
+    font-size: 13px;
+    color: #aaa;
+    font-weight: 500;
+  }
+  
+  /* PROJETS */
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  
+  .project-card {
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 14px;
+    padding: 1.5rem;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  
+  .project-card:hover {
+    border-color: #6ee7f7;
+    transform: translateY(-4px);
+  }
+  
+  .project-top {
+    font-size: 36px;
+    margin-bottom: 1rem;
+  }
+  
+  .project-card h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 0.5rem;
+  }
+  
+  .project-card p {
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 1rem;
+    line-height: 1.7;
+  }
+  
+  .project-tag {
+    display: inline-block;
+    background: rgba(110, 231, 247, 0.1);
+    color: #6ee7f7;
+    border: 1px solid rgba(110, 231, 247, 0.2);
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    margin-right: 6px;
+    margin-top: 4px;
+  }
+  
+  /*  FOOTER */
+  .footer {
+    background: #0a0a0a;
+    text-align: center;
+    padding: 2rem;
+    color: #555;
+    font-size: 14px;
+    border-top: 1px solid #1f1f1f;
+  }
+  
+  .footer strong {
+    color: #6ee7f7;
+  }
+  
+  .footer-sub {
+    margin-top: 6px;
+    font-size: 12px;
+    color: #3a3a3a;
+  }
